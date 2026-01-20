@@ -1,0 +1,11 @@
+Date,Region,Product,Category,Sales,Quantity,Profit
+2024-01-01,North,Laptop,Electronics,1200,5,200
+2024-01-02,South,Smartphone,Electronics,800,10,150
+2024-01-03,East,Desk Chair,Furniture,150,8,40
+2024-01-04,West,Coffee Table,Furniture,300,3,80
+2024-01-05,North,Headphones,Electronics,100,20,30
+2024-01-06,South,Bookshelf,Furniture,200,4,50
+2024-01-07,East,Laptop,Electronics,1200,2,240
+2024-01-08,West,Smartphone,Electronics,800,5,120
+2024-01-09,North,Desk,Furniture,400,2,100
+2024-01-10,South,Monitor,Electronics,250,6,60
