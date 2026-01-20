@@ -11,6 +11,20 @@ A powerful local data analysis tool built with **Streamlit** and **Ollama**. Cha
 - **Self-Healing Code**: Automatically fixes generated Python code if errors occur.
 - **Model Selection**: Choose between models (e.g., `mistral` for power, `llama3.2:1b` for speed/low memory).
 
+## 🏗️ Architecture & Design Decisions
+
+### Why Local AI (Ollama) instead of Cloud APIs?
+For this implementation, I chose a **Local-First Architecture** using **Ollama** instead of cloud providers (Azure/AWS) for specific reasons:
+1.  **Data Privacy**: Financial/Sales data never leaves the user's machine, addressing a critical security requirement for enterprise data tools.
+2.  **Zero-Latency Loop**: The "Self-Healing App" requires multiple rapid-fire roundtrips between the code runner and the LLM to fix errors. Local inference eliminates internet latency, making the "healing" process instant.
+3.  **Cost Efficiency**: Eliminates token costs during the high-iteration development phase ("vibe coding"), allowing for unrestricted testing of the RAG/Agent workflows.
+4.  **Agility**: Allowed for rapid prototyping of the **Agentic Workflow** (Code Generation -> Execution -> Correction) without managing cloud IAM roles or API quotas.
+
+**Tech Stack:**
+- **Frontend**: Streamlit
+- **LLM Runtime**: Ollama (Mistral / Llama 3)
+- **Engine**: Python (Pandas/Plotly)
+
 ## 🛠️ Installation
 
 1.  **Clone the repository**:
